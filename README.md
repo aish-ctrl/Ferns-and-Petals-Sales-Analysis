@@ -101,7 +101,7 @@ The project delivers an interactive and visually structured sales analytics dash
 By consolidating key performance indicators and multiple analytical views into a single dashboard, it provides a convenient way to monitor revenue, evaluate product performance, understand customer purchasing behavior, and explore sales trends.
 
 👨‍💻 Author
-
+AISHWARYA B C 
 Sales Data Analysis Project
 
 Turning Sales Data into Meaningful Business Insights.
